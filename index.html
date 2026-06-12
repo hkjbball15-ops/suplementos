@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Suplementos Fitness en Jericó | Complementa tu Entrenamiento</title>
+    <meta name="description" content="Descubre nuestra selección de suplementos fitness en Jericó, Colombia. Proteínas, creatinas y aminoácidos originales para apoyar tu rendimiento deportivo.">
+    <meta name="keywords" content="suplementos fitness, proteina whey, creatina, nutricion deportiva, suplementos jerico, rendimiento deportivo">
+    <meta name="author" content="Martha Lucia Triana Mejia">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:title" content="Catálogo de Suplementos Fitness - Jericó">
+    <meta property="og:description" content="Encuentra la suplementación adecuada para complementar tu rutina y alcanzar tus objetivos deportivos.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "Suplementos Fitness - Martha Lucia Triana Mejia",
+      "image": "",
+      "telephone": "+573116754654",
+      "email": "hkjbball15@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cra. 2 #7-56",
+        "addressLocality": "Jericó",
+        "addressRegion": "Antioquia",
+        "addressCountry": "CO"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    }
+    </script>
+    
+    <style>
+        /* ================= VARIABLES Y RESET ================= */
+        :root {
+            --bg-color: #121212;
+            --surface-color: #1e1e1e;
+            --primary: #ff5e00; /* Naranja enérgico fitness */
+            --primary-hover: #e05300;
+            --text-main: #ffffff;
+            --text-muted: #a0a0a0;
+            --border-color: #333333;
+            --font-main: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--font-main); background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; }
+        a { text-decoration: none; color: var(--primary); transition: color 0.3s; }
+        a:hover { color: var(--primary-hover); }
+        ul { list-style: none; }
+
+        /* ================= ESTRUCTURA ================= */
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 1rem; color: #fff; text-transform: uppercase; font-weight: 800; }
+        .section-title span { color: var(--primary); }
+        .section-subtitle { text-align: center; color: var(--text-muted); margin-bottom: 3rem; font-size: 1.1rem; max-width: 700px; margin-left: auto; margin-right: auto; }
+        section { padding: 80px 0; }
+        
+        .btn-primary {
+            display: inline-block;
+            background-color: var(--primary);
+            color: #fff;
+            padding: 16px 32px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .btn-primary:hover { background-color: var(--primary-hover); transform: translateY(-2px); color: #fff; }
+
+        /* ================= HEADER Y HERO ================= */
+        header { background: rgba(18, 18, 18, 0.95); padding: 20px 0; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--border-color); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 900; color: #fff; text-transform: uppercase; letter-spacing: 2px; }
+        .logo span { color: var(--primary); }
+        
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(18,18,18,0.8), rgba(18,18,18,0.95)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1920&q=80') center/cover;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .hero h1 { font-size: 3.5rem; line-height: 1.2; margin-bottom: 20px; text-transform: uppercase; font-weight: 800; }
+        .hero p { font-size: 1.2rem; color: #ccc; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto; }
+
+        /* ================= GRIDS ================= */
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        .card {
+            background-color: var(--surface-color);
+            padding: 40px 30px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            transition: border-color 0.3s, transform 0.3s;
+        }
+        .card:hover { border-color: var(--primary); transform: translateY(-5px); }
+        .card h3 { margin-bottom: 15px; font-size: 1.4rem; color: #fff; text-transform: uppercase; }
+        .card p { color: var(--text-muted); font-size: 0.95rem; }
+
+        /* ================= PRUEBA SOCIAL / TRANSPARENCIA ================= */
+        .commitment { background-color: var(--primary); color: #fff; padding: 60px 20px; text-align: center; }
+        .commitment p { font-size: 1.2rem; max-width: 800px; margin: 0 auto; font-weight: 500; font-style: italic; }
+
+        /* ================= CONTACTO Y FORMULARIO ================= */
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .contact-info { background: var(--surface-color); padding: 40px; border-radius: 8px; border: 1px solid var(--border-color); }
+        .contact-info h3 { margin-bottom: 20px; color: var(--primary); font-size: 1.5rem; text-transform: uppercase; }
+        .contact-info p { margin-bottom: 15px; display: flex; flex-direction: column; color: #ccc; }
+        .contact-info strong { color: #fff; margin-bottom: 5px; font-size: 0.9rem; text-transform: uppercase; }
+
+        .form-group { margin-bottom: 20px; text-align: left; }
+        .form-group label { display: block; margin-bottom: 8px; font-size: 0.9rem; color: var(--text-muted); font-weight: bold; }
+        .form-group input, .form-group select {
+            width: 100%; padding: 15px; border-radius: 4px;
+            background: #121212; border: 1px solid var(--border-color); color: #fff;
+            font-family: inherit; transition: border-color 0.3s;
+        }
+        .form-group input:focus, .form-group select:focus { outline: none; border-color: var(--primary); }
+
+        .privacy-check { display: flex; gap: 10px; align-items: flex-start; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px; }
+        .privacy-check input { margin-top: 3px; }
+
+        #formStatus { display: none; margin-top: 20px; padding: 15px; border-radius: 4px; background: rgba(255, 94, 0, 0.1); border: 1px solid var(--primary); color: #fff; text-align: center; font-weight: bold; }
+
+        /* ================= FOOTER ================= */
+        footer { background: #080808; padding: 40px 0; text-align: center; border-top: 1px solid var(--border-color); }
+        .footer-warning { border: 1px solid #333; padding: 15px; max-width: 800px; margin: 0 auto 20px auto; color: #888; font-size: 0.85rem; border-radius: 4px; }
+        .footer-links { margin-bottom: 20px; }
+        .footer-links a { margin: 0 15px; font-size: 0.9rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+        .footer-copy { font-size: 0.85rem; color: #555; }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .nav-container { flex-direction: column; gap: 15px; }
+            .footer-links a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">FIT<span>SUPP</span></div>
+            <nav>
+                <a href="#catalogo" style="margin-right:20px; color: #fff; font-weight: bold;">Catálogo</a>
+                <a href="#contacto" style="color: var(--primary); font-weight: bold;">Cotizar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Apoya tu Rendimiento con <span>Suplementos Deportivos</span></h1>
+                <p>Encuentra en Jericó una selección de proteínas, creatinas y aminoácidos de marcas reconocidas para complementar tu nutrición y entrenamiento diario.</p>
+                <a href="#contacto" class="btn-primary">Solicita el Catálogo de Suplementos</a>
+            </div>
+        </section>
+
+        <section id="beneficios" class="container">
+            <h2 class="section-title">Nuestro <span>Compromiso</span></h2>
+            <p class="section-subtitle">Brindamos productos confiables y atención dedicada para quienes buscan mantener un estilo de vida activo.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Productos Originales</h3>
+                    <p>Comercializamos suplementos sellados y verificables, garantizando la calidad de los ingredientes que consumes.</p>
+                </div>
+                <div class="card">
+                    <h3>Variedad de Opciones</h3>
+                    <p>Contamos con opciones para diferentes objetivos: desde recuperación muscular (proteínas) hasta apoyo en el rendimiento (creatinas).</p>
+                </div>
+                <div class="card">
+                    <h3>Atención en Jericó</h3>
+                    <p>Asesoría en nuestro punto de atención o vía telefónica para ayudarte a elegir el suplemento que mejor se adapte a tus necesidades.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" style="background-color: var(--surface-color);">
+            <div class="container">
+                <h2 class="section-title">Categorías <span>Principales</span></h2>
+                <div class="grid-3">
+                    <div class="card" style="background: var(--bg-color); border: none; border-bottom: 3px solid var(--primary);">
+                        <h3>Proteínas</h3>
+                        <p>Fórmulas Whey, Isolatadas y opciones veganas diseñadas para apoyar la recuperación y el mantenimiento de la masa muscular después del ejercicio.</p>
+                    </div>
+                    <div class="card" style="background: var(--bg-color); border: none; border-bottom: 3px solid var(--primary);">
+                        <h3>Creatinas y Aminoácidos</h3>
+                        <p>Suplementación enfocada en la producción de energía a corto plazo (Creatina Monohidratada) y apoyo en la síntesis proteica (BCAAs/EAAs).</p>
+                    </div>
+                    <div class="card" style="background: var(--bg-color); border: none; border-bottom: 3px solid var(--primary);">
+                        <h3>Pre-Entrenos</h3>
+                        <p>Fórmulas diseñadas para consumirse antes de la actividad física, orientadas a brindar un extra de concentración y energía durante rutinas exigentes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="commitment">
+            <div class="container">
+                <p>"Entendemos que no existen atajos ni productos milagrosos. Los suplementos son herramientas que, sumadas a la disciplina, un entrenamiento constante y una dieta balanceada, te ayudan a acercarte a tus metas físicas y deportivas."</p>
+            </div>
+        </section>
+
+        <section id="contacto" class="container">
+            <h2 class="section-title">Cotiza tus <span>Suplementos</span></h2>
+            <p class="section-subtitle">Déjanos tus datos y te enviaremos información sobre disponibilidad y precios actuales.</p>
+            
+            <div class="contact-grid">
+                
+                <div class="contact-info">
+                    <h3>Atención al Cliente</h3>
+                    <p>Operamos con total transparencia institucional en Colombia.</p>
+                    <br>
+                    <p><strong>Titular Responsable:</strong> Martha Lucia Triana Mejia</p>
+                    <p><strong>Ubicación Oficial:</strong> Cra. 2 #7-56, Jericó, Antioquia, Colombia</p>
+                    <p><strong>Teléfono / WhatsApp:</strong> <a href="tel:+573116754654" style="color: var(--text-main);">311 675 4654</a></p>
+                    <p><strong>Correo Electrónico:</strong> <a href="mailto:hkjbball15@gmail.com" style="color: var(--text-main);">hkjbball15@gmail.com</a></p>
+                    <p><strong>Horario de Atención:</strong> Lunes a Domingo de 8:00 am a 5:00 pm</p>
+                </div>
+
+                <div style="background: var(--surface-color); padding: 40px; border-radius: 8px; border: 1px solid var(--border-color);">
+                    <form id="leadForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo</label>
+                            <input type="text" id="nombre" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Número de Celular</label>
+                            <input type="tel" id="telefono" required placeholder="Tu teléfono">
+                        </div>
+                        <div class="form-group">
+                            <label for="interes">¿Qué producto buscas?</label>
+                            <select id="interes" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="Proteinas">Proteínas</option>
+                                <option value="Creatinas">Creatinas</option>
+                                <option value="Aminoacidos">Aminoácidos / BCAAs</option>
+                                <option value="Quemadores">Pre-Entrenos</option>
+                                <option value="CatalogoGeneral">Quiero ver todo el catálogo</option>
+                            </select>
+                        </div>
+                        <div class="privacy-check">
+                            <input type="checkbox" id="privacidad" required>
+                            <label for="privacidad">Acepto la <a href="politica-de-privacidad.html" target="_blank">Política de Privacidad</a> y el tratamiento de mis datos para envío de cotizaciones.</label>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Solicitar Catálogo / Cotización</button>
+                    </form>
+                    
+                    <div id="formStatus">
+                        ¡Mensaje enviado con éxito! Te contactaremos pronto con la información de nuestros suplementos.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-warning">
+                <strong>Aviso Importante:</strong> Los productos comercializados en esta página son suplementos dietarios y no son medicamentos. No suplen una alimentación equilibrada. Su consumo es responsabilidad de quien los recomienda y de quien los consume.
+            </div>
+            <div class="footer-links">
+                <a href="politica-de-privacidad.html">Política de Privacidad</a>
+                <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+            </div>
+            <p class="footer-copy">
+                &copy; <span id="year"></span> Suplementos Fitness - Martha Lucia Triana Mejia. Todos los derechos reservados.<br>
+                Cra. 2 #7-56, Jericó, Colombia.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Evita recarga de página y redirecciones extrañas
+            
+            // Muestra mensaje de confirmación
+            document.getElementById('formStatus').style.display = 'block';
+            this.reset();
+            
+            // Oculta el mensaje después de 5 segundos
+            setTimeout(() => {
+                document.getElementById('formStatus').style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
